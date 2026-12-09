@@ -1,2 +1,2 @@
-# WEB-Pasteler-a
+# WEB-Pasteleria
 Landpage de una web de un pasteleria
